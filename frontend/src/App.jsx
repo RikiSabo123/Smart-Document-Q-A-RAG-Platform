@@ -90,7 +90,7 @@ export default function App() {
   return (
     <main style={{ fontFamily: 'Arial, sans-serif', padding: 24, maxWidth: 980, margin: '0 auto' }}>
       <h1>Smart Document Q&A</h1>
-      <p>מערכת RAG לתשובות מבוססות מסמכים עם FastAPI, ChromaDB ו-OpenAI.</p>
+      <p>מערכת RAG לתשובות מבוססות מסמכים עם FastAPI, ChromaDB ו-Gemini.</p>
 
       <section style={{ display: 'grid', gap: 16, marginTop: 24 }}>
         <label style={cardStyle}>
